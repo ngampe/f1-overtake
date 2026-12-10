@@ -1,0 +1,39 @@
+{
+ "circuit": "Miami",
+ "n": 1666,
+ "pos_rate": 0.06482593037214886,
+ "val": [
+  "Baku",
+  "Montr\u00e9al",
+  "Jeddah",
+  "S\u00e3o Paulo"
+ ],
+ "methods": {
+  "Gap heuristic": {
+   "pr_auc": 0.43830644314879913,
+   "roc_auc": 0.868635002139495,
+   "f1": 0.45662100456621
+  },
+  "Logistic regression": {
+   "pr_auc": 0.4790115677793668,
+   "roc_auc": 0.895967051775781,
+   "f1": 0.4774774774774775
+  },
+  "XGBoost (grid)": {
+   "pr_auc": 0.41430603587508436,
+   "roc_auc": 0.880206104692626,
+   "f1": 0.42
+  },
+  "XGBoost (Optuna)": {
+   "pr_auc": 0.42226152721460947,
+   "roc_auc": 0.8911294156801217,
+   "f1": 0.49765258215962443
+  },
+  "ReAct agent (transferred configs)": {
+   "pr_auc": 0.39983524499155365,
+   "roc_auc": 0.8745577386329418,
+   "f1": 0.440452585879229
+  }
+ },
+ "agent_n_configs": 6
+}

@@ -1,0 +1,39 @@
+{
+ "circuit": "Yas Island",
+ "n": 938,
+ "pos_rate": 0.10767590618336886,
+ "val": [
+  "S\u00e3o Paulo",
+  "Silverstone",
+  "Austin",
+  "Lusail"
+ ],
+ "methods": {
+  "Gap heuristic": {
+   "pr_auc": 0.35145638692756165,
+   "roc_auc": 0.7833966192318155,
+   "f1": 0.37755102040816324
+  },
+  "Logistic regression": {
+   "pr_auc": 0.46999815755755486,
+   "roc_auc": 0.8550812070454357,
+   "f1": 0.5022026431718062
+  },
+  "XGBoost (grid)": {
+   "pr_auc": 0.5537407415779128,
+   "roc_auc": 0.8923193394608278,
+   "f1": 0.5588235294117647
+  },
+  "XGBoost (Optuna)": {
+   "pr_auc": 0.5628943167275069,
+   "roc_auc": 0.8974295278990265,
+   "f1": 0.5700483091787439
+  },
+  "ReAct agent (transferred configs)": {
+   "pr_auc": 0.5510330157794708,
+   "roc_auc": 0.8936678614097969,
+   "f1": 0.5769533871701055
+  }
+ },
+ "agent_n_configs": 3
+}

@@ -1,0 +1,39 @@
+{
+ "circuit": "Suzuka",
+ "n": 697,
+ "pos_rate": 0.10903873744619799,
+ "val": [
+  "Yas Island",
+  "Las Vegas",
+  "Silverstone",
+  "Monaco"
+ ],
+ "methods": {
+  "Gap heuristic": {
+   "pr_auc": 0.5002817603976678,
+   "roc_auc": 0.8617467581998475,
+   "f1": 0.4297520661157025
+  },
+  "Logistic regression": {
+   "pr_auc": 0.7522744075811827,
+   "roc_auc": 0.9279599966098822,
+   "f1": 0.6358974358974359
+  },
+  "XGBoost (grid)": {
+   "pr_auc": 0.7758247432684755,
+   "roc_auc": 0.9386070853462157,
+   "f1": 0.6354166666666666
+  },
+  "XGBoost (Optuna)": {
+   "pr_auc": 0.761390811680055,
+   "roc_auc": 0.9398677854055428,
+   "f1": 0.6666666666666666
+  },
+  "ReAct agent (transferred configs)": {
+   "pr_auc": 0.7795591958116793,
+   "roc_auc": 0.9468846229906488,
+   "f1": 0.6656666733920987
+  }
+ },
+ "agent_n_configs": 6
+}

@@ -1,0 +1,39 @@
+{
+ "circuit": "Spa-Francorchamps",
+ "n": 989,
+ "pos_rate": 0.08190091001011122,
+ "val": [
+  "Silverstone",
+  "Monaco",
+  "Barcelona",
+  "Mexico City"
+ ],
+ "methods": {
+  "Gap heuristic": {
+   "pr_auc": 0.3344571886104123,
+   "roc_auc": 0.8088867134388427,
+   "f1": 0.39520958083832336
+  },
+  "Logistic regression": {
+   "pr_auc": 0.45417110761534346,
+   "roc_auc": 0.839152662206994,
+   "f1": 0.3851851851851852
+  },
+  "XGBoost (grid)": {
+   "pr_auc": 0.4650027816893431,
+   "roc_auc": 0.8586093435579485,
+   "f1": 0.373134328358209
+  },
+  "XGBoost (Optuna)": {
+   "pr_auc": 0.4548757189554162,
+   "roc_auc": 0.857412846032523,
+   "f1": 0.366412213740458
+  },
+  "ReAct agent (transferred configs)": {
+   "pr_auc": 0.4461249606772424,
+   "roc_auc": 0.855405086927358,
+   "f1": 0.34801103749994783
+  }
+ },
+ "agent_n_configs": 3
+}

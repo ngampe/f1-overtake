@@ -1,0 +1,17 @@
+id,circuit,year,lap_number,attacker_abbr,defender_abbr,label,secs_into_lap,reason
+9,Miami,2023,25.0,GAS,STR,0,0.3,lap data disagrees
+16,Silverstone,2023,44.0,GAS,STR,1,17.7,pit in window
+18,Spa-Francorchamps,2023,13.0,SAR,SAI,1,42.5,lap data disagrees
+19,Spa-Francorchamps,2023,24.0,RUS,ZHO,1,0.5,pit in window
+21,Monza,2023,51.0,MAG,HUL,1,80.1,lap data disagrees
+24,Lusail,2023,50.0,GAS,STR,0,40.7,lap data disagrees
+26,Austin,2023,3.0,RIC,ZHO,1,40.7,lap data disagrees
+27,Mexico City,2023,36.0,GAS,NOR,0,18.6,lap data disagrees
+28,Mexico City,2023,65.0,OCO,HUL,0,33.6,lap data disagrees
+29,Las Vegas,2023,32.0,STR,ALB,1,40.9,lap data disagrees
+32,Sakhir,2024,28.0,GAS,BOT,0,0.6,lap data disagrees
+33,Sakhir,2024,48.0,SAR,OCO,1,1.0,lap data disagrees
+42,Montréal,2024,24.0,HAM,ALO,1,0.7,pit in window
+43,Montréal,2024,31.0,MAG,SAI,1,0.9,lap data disagrees
+48,Budapest,2024,33.0,RIC,ZHO,0,6.4,lap data disagrees
+55,Mexico City,2024,61.0,NOR,LEC,0,11.9,lap data disagrees

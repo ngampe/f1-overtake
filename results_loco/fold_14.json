@@ -1,0 +1,39 @@
+{
+ "circuit": "Monza",
+ "n": 1009,
+ "pos_rate": 0.06640237859266601,
+ "val": [
+  "Melbourne",
+  "Miami",
+  "Mexico City",
+  "Montr\u00e9al"
+ ],
+ "methods": {
+  "Gap heuristic": {
+   "pr_auc": 0.4406815482375753,
+   "roc_auc": 0.8680007605285673,
+   "f1": 0.46808510638297873
+  },
+  "Logistic regression": {
+   "pr_auc": 0.6010298157691487,
+   "roc_auc": 0.9138542954019709,
+   "f1": 0.543046357615894
+  },
+  "XGBoost (grid)": {
+   "pr_auc": 0.6329052468252537,
+   "roc_auc": 0.9192968279621002,
+   "f1": 0.5786163522012578
+  },
+  "XGBoost (Optuna)": {
+   "pr_auc": 0.6157731489518047,
+   "roc_auc": 0.9165003010425579,
+   "f1": 0.5625
+  },
+  "ReAct agent (transferred configs)": {
+   "pr_auc": 0.6057698903402094,
+   "roc_auc": 0.9225264336491638,
+   "f1": 0.5975226702598718
+  }
+ },
+ "agent_n_configs": 3
+}

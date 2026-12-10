@@ -1,0 +1,16 @@
+9 wrong attacker did pass and hold; labelled failure
+16 ok pass confirmed
+19 ok pass confirmed
+21 wrong no overtake
+24 ok no pass
+26 ok pass confirmed
+27 ok no pass
+28 ok no pass
+29 wrong no overtake
+32 ok no pass
+33 wrong defender was a lapped car, no overtake
+42 wrong no overtake
+43 wrong no overtake
+48 ok no pass
+55 ok no pass on footage
+18 ok matches the label

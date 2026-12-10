@@ -1,0 +1,39 @@
+{
+ "circuit": "S\u00e3o Paulo",
+ "n": 769,
+ "pos_rate": 0.06762028608582575,
+ "val": [
+  "Lusail",
+  "Budapest",
+  "Baku",
+  "Mexico City"
+ ],
+ "methods": {
+  "Gap heuristic": {
+   "pr_auc": 0.3521107271280994,
+   "roc_auc": 0.7989486106640918,
+   "f1": 0.3487179487179487
+  },
+  "Logistic regression": {
+   "pr_auc": 0.41274596907238315,
+   "roc_auc": 0.8358277008904624,
+   "f1": 0.4067796610169492
+  },
+  "XGBoost (grid)": {
+   "pr_auc": 0.41751072912630893,
+   "roc_auc": 0.8215320244608948,
+   "f1": 0.43243243243243246
+  },
+  "XGBoost (Optuna)": {
+   "pr_auc": 0.42797135364789524,
+   "roc_auc": 0.8424793477094732,
+   "f1": 0.41818181818181815
+  },
+  "ReAct agent (transferred configs)": {
+   "pr_auc": 0.41035086015072225,
+   "roc_auc": 0.8309373100168079,
+   "f1": 0.4002261548370638
+  }
+ },
+ "agent_n_configs": 6
+}

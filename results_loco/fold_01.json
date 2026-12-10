@@ -1,0 +1,39 @@
+{
+ "circuit": "Baku",
+ "n": 1489,
+ "pos_rate": 0.024848891873740765,
+ "val": [
+  "Austin",
+  "Montr\u00e9al",
+  "Spielberg",
+  "Yas Island"
+ ],
+ "methods": {
+  "Gap heuristic": {
+   "pr_auc": 0.35923056113921675,
+   "roc_auc": 0.8845022708659072,
+   "f1": 0.2413793103448276
+  },
+  "Logistic regression": {
+   "pr_auc": 0.5093639081431623,
+   "roc_auc": 0.9123855260218897,
+   "f1": 0.35135135135135137
+  },
+  "XGBoost (grid)": {
+   "pr_auc": 0.48256554742153096,
+   "roc_auc": 0.9221018539200357,
+   "f1": 0.3851851851851852
+  },
+  "XGBoost (Optuna)": {
+   "pr_auc": 0.5089035146253119,
+   "roc_auc": 0.9248752885116521,
+   "f1": 0.3393939393939394
+  },
+  "ReAct agent (transferred configs)": {
+   "pr_auc": 0.49792143468624245,
+   "roc_auc": 0.9189561462288736,
+   "f1": 0.3683294364939453
+  }
+ },
+ "agent_n_configs": 3
+}

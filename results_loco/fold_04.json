@@ -1,0 +1,39 @@
+{
+ "circuit": "Imola",
+ "n": 392,
+ "pos_rate": 0.07142857142857142,
+ "val": [
+  "Barcelona",
+  "Austin",
+  "Zandvoort",
+  "Sakhir"
+ ],
+ "methods": {
+  "Gap heuristic": {
+   "pr_auc": 0.7202014157746802,
+   "roc_auc": 0.9432888540031397,
+   "f1": 0.7037037037037037
+  },
+  "Logistic regression": {
+   "pr_auc": 0.8614676559387342,
+   "roc_auc": 0.96212715855573,
+   "f1": 0.5681818181818182
+  },
+  "XGBoost (grid)": {
+   "pr_auc": 0.814034754652976,
+   "roc_auc": 0.959085557299843,
+   "f1": 0.525
+  },
+  "XGBoost (Optuna)": {
+   "pr_auc": 0.8758498025292148,
+   "roc_auc": 0.9691915227629513,
+   "f1": 0.6493506493506493
+  },
+  "ReAct agent (transferred configs)": {
+   "pr_auc": 0.8429763221303294,
+   "roc_auc": 0.9642530088958661,
+   "f1": 0.5481026773512916
+  }
+ },
+ "agent_n_configs": 3
+}

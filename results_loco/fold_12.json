@@ -1,0 +1,39 @@
+{
+ "circuit": "Monaco",
+ "n": 1215,
+ "pos_rate": 0.006584362139917695,
+ "val": [
+  "Las Vegas",
+  "Barcelona",
+  "Spa-Francorchamps",
+  "Sakhir"
+ ],
+ "methods": {
+  "Gap heuristic": {
+   "pr_auc": 0.33768262639918895,
+   "roc_auc": 0.7438898094449047,
+   "f1": 0.041884816753926704
+  },
+  "Logistic regression": {
+   "pr_auc": 0.2291510025977598,
+   "roc_auc": 0.8249792874896437,
+   "f1": 0.0425531914893617
+  },
+  "XGBoost (grid)": {
+   "pr_auc": 0.28287322985508095,
+   "roc_auc": 0.8097555923777962,
+   "f1": 0.05154639175257732
+  },
+  "XGBoost (Optuna)": {
+   "pr_auc": 0.30951643271000623,
+   "roc_auc": 0.7808616404308202,
+   "f1": 0.06779661016949153
+  },
+  "ReAct agent (transferred configs)": {
+   "pr_auc": 0.28474002239868756,
+   "roc_auc": 0.7798260149130075,
+   "f1": 0.04623224417442937
+  }
+ },
+ "agent_n_configs": 3
+}

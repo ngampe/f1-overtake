@@ -1,0 +1,39 @@
+{
+ "circuit": "Silverstone",
+ "n": 1090,
+ "pos_rate": 0.046788990825688076,
+ "val": [
+  "S\u00e3o Paulo",
+  "Suzuka",
+  "Spielberg",
+  "Melbourne"
+ ],
+ "methods": {
+  "Gap heuristic": {
+   "pr_auc": 0.28422610489623595,
+   "roc_auc": 0.8485534733623961,
+   "f1": 0.4032258064516129
+  },
+  "Logistic regression": {
+   "pr_auc": 0.20821290702771053,
+   "roc_auc": 0.8103568665194663,
+   "f1": 0.2692307692307692
+  },
+  "XGBoost (grid)": {
+   "pr_auc": 0.2943325927847565,
+   "roc_auc": 0.8340598992243673,
+   "f1": 0.2608695652173913
+  },
+  "XGBoost (Optuna)": {
+   "pr_auc": 0.319392647985086,
+   "roc_auc": 0.826643265583423,
+   "f1": 0.2597402597402597
+  },
+  "ReAct agent (transferred configs)": {
+   "pr_auc": 0.2905691195908686,
+   "roc_auc": 0.836550982279341,
+   "f1": 0.2807972761115756
+  }
+ },
+ "agent_n_configs": 3
+}

@@ -1,0 +1,10 @@
+fastf1>=3.8
+xgboost
+optuna
+scikit-learn
+pandas
+numpy
+matplotlib
+scipy
+shap
+google-genai

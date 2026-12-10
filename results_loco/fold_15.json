@@ -1,0 +1,39 @@
+{
+ "circuit": "Sakhir",
+ "n": 993,
+ "pos_rate": 0.05639476334340383,
+ "val": [
+  "Yas Island",
+  "Miami",
+  "Montr\u00e9al",
+  "Lusail"
+ ],
+ "methods": {
+  "Gap heuristic": {
+   "pr_auc": 0.26305471896384935,
+   "roc_auc": 0.8535599939015094,
+   "f1": 0.24528301886792453
+  },
+  "Logistic regression": {
+   "pr_auc": 0.5753535012444125,
+   "roc_auc": 0.9034342125323982,
+   "f1": 0.5747126436781609
+  },
+  "XGBoost (grid)": {
+   "pr_auc": 0.603554544195205,
+   "roc_auc": 0.8919042536972099,
+   "f1": 0.5714285714285714
+  },
+  "XGBoost (Optuna)": {
+   "pr_auc": 0.5705076876257642,
+   "roc_auc": 0.9111907302942521,
+   "f1": 0.5454545454545454
+  },
+  "ReAct agent (transferred configs)": {
+   "pr_auc": 0.5834454812942079,
+   "roc_auc": 0.9062230014738019,
+   "f1": 0.5434389052940382
+  }
+ },
+ "agent_n_configs": 3
+}

@@ -1,0 +1,39 @@
+{
+ "circuit": "Spielberg",
+ "n": 862,
+ "pos_rate": 0.08932714617169374,
+ "val": [
+  "Las Vegas",
+  "Baku",
+  "Melbourne",
+  "Imola"
+ ],
+ "methods": {
+  "Gap heuristic": {
+   "pr_auc": 0.3596339976804854,
+   "roc_auc": 0.8509885019439158,
+   "f1": 0.11235955056179775
+  },
+  "Logistic regression": {
+   "pr_auc": 0.5280816549925605,
+   "roc_auc": 0.8998593762924973,
+   "f1": 0.4074074074074074
+  },
+  "XGBoost (grid)": {
+   "pr_auc": 0.5807546653121998,
+   "roc_auc": 0.9140540987674746,
+   "f1": 0.5142857142857142
+  },
+  "XGBoost (Optuna)": {
+   "pr_auc": 0.5769252598826436,
+   "roc_auc": 0.9215485151790883,
+   "f1": 0.5454545454545454
+  },
+  "ReAct agent (transferred configs)": {
+   "pr_auc": 0.5739252269270735,
+   "roc_auc": 0.9177378884385253,
+   "f1": 0.5402373850360428
+  }
+ },
+ "agent_n_configs": 3
+}

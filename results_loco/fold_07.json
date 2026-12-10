@@ -1,0 +1,39 @@
+{
+ "circuit": "Lusail",
+ "n": 724,
+ "pos_rate": 0.0787292817679558,
+ "val": [
+  "Spielberg",
+  "Baku",
+  "S\u00e3o Paulo",
+  "Shanghai"
+ ],
+ "methods": {
+  "Gap heuristic": {
+   "pr_auc": 0.39445090373335995,
+   "roc_auc": 0.9058102527683527,
+   "f1": 0.42592592592592593
+  },
+  "Logistic regression": {
+   "pr_auc": 0.45480508199670805,
+   "roc_auc": 0.9165417291354322,
+   "f1": 0.543859649122807
+  },
+  "XGBoost (grid)": {
+   "pr_auc": 0.4626910371144805,
+   "roc_auc": 0.9199610720955311,
+   "f1": 0.5486725663716814
+  },
+  "XGBoost (Optuna)": {
+   "pr_auc": 0.49565777885449086,
+   "roc_auc": 0.9204608222204687,
+   "f1": 0.5242718446601942
+  },
+  "ReAct agent (transferred configs)": {
+   "pr_auc": 0.5308037942670573,
+   "roc_auc": 0.9249936435291125,
+   "f1": 0.5646498469258833
+  }
+ },
+ "agent_n_configs": 3
+}

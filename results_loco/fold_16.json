@@ -1,0 +1,39 @@
+{
+ "circuit": "Shanghai",
+ "n": 476,
+ "pos_rate": 0.10084033613445378,
+ "val": [
+  "Suzuka",
+  "Mexico City",
+  "Imola",
+  "Monaco"
+ ],
+ "methods": {
+  "Gap heuristic": {
+   "pr_auc": 0.5581757949772902,
+   "roc_auc": 0.875,
+   "f1": 0.5263157894736842
+  },
+  "Logistic regression": {
+   "pr_auc": 0.6141760481973664,
+   "roc_auc": 0.9059579439252337,
+   "f1": 0.3548387096774194
+  },
+  "XGBoost (grid)": {
+   "pr_auc": 0.6133628186225302,
+   "roc_auc": 0.9043516355140188,
+   "f1": 0.3939393939393939
+  },
+  "XGBoost (Optuna)": {
+   "pr_auc": 0.5986035972960722,
+   "roc_auc": 0.8998247663551402,
+   "f1": 0.4057971014492754
+  },
+  "ReAct agent (transferred configs)": {
+   "pr_auc": 0.5789426172461907,
+   "roc_auc": 0.8969474731741087,
+   "f1": 0.3965363317908061
+  }
+ },
+ "agent_n_configs": 9
+}

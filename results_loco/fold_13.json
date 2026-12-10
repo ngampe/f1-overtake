@@ -1,0 +1,39 @@
+{
+ "circuit": "Montr\u00e9al",
+ "n": 1260,
+ "pos_rate": 0.03650793650793651,
+ "val": [
+  "Barcelona",
+  "Silverstone",
+  "Mexico City",
+  "Baku"
+ ],
+ "methods": {
+  "Gap heuristic": {
+   "pr_auc": 0.14536198651842624,
+   "roc_auc": 0.7219396891340163,
+   "f1": 0.17254901960784313
+  },
+  "Logistic regression": {
+   "pr_auc": 0.11218010488420962,
+   "roc_auc": 0.709243607191462,
+   "f1": 0.1917808219178082
+  },
+  "XGBoost (grid)": {
+   "pr_auc": 0.13064274071013537,
+   "roc_auc": 0.7402048563856457,
+   "f1": 0.18461538461538463
+  },
+  "XGBoost (Optuna)": {
+   "pr_auc": 0.16159628756090763,
+   "roc_auc": 0.7394527612635198,
+   "f1": 0.15706806282722513
+  },
+  "ReAct agent (transferred configs)": {
+   "pr_auc": 0.1385932183532392,
+   "roc_auc": 0.7317945228374282,
+   "f1": 0.18030057988751932
+  }
+ },
+ "agent_n_configs": 3
+}

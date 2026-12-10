@@ -1,0 +1,33 @@
+{
+ "circuit": "Barcelona",
+ "n": 709,
+ "pos_rate": 0.1382228490832158,
+ "val": [
+  "Montr\u00e9al",
+  "Marina Bay",
+  "Spa-Francorchamps",
+  "Melbourne"
+ ],
+ "methods": {
+  "Gap heuristic": {
+   "pr_auc": 0.6670780569707443,
+   "roc_auc": 0.9060088847322889,
+   "f1": 0.5
+  },
+  "Logistic regression": {
+   "pr_auc": 0.7983578407654509,
+   "roc_auc": 0.9357693977754769,
+   "f1": 0.675
+  },
+  "XGBoost (grid)": {
+   "pr_auc": 0.8301004645202447,
+   "roc_auc": 0.94398610508033,
+   "f1": 0.7487179487179487
+  },
+  "XGBoost (Optuna)": {
+   "pr_auc": 0.7894901017634376,
+   "roc_auc": 0.9367213333778683,
+   "f1": 0.6808510638297872
+  }
+ }
+}
